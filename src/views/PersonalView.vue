@@ -5,7 +5,9 @@
             <div class="col-md-3">
                 <div class="card shadow p-2">
                     <div class="card-header p-0">
-                        <img src="https://rms.trattc.ac.th/files/44595_21020416161114.jpg" class="card-img-top" alt="img">
+                        <a href="https://rms.trattc.ac.th/pms_graph.php?p=&people_dep_id=204&mod=&title=%CA%D2%A2%D2%C7%D4%AA%D2%AA%E8%D2%A7%E4%BF%BF%E9%D2#data" target="_blank">
+                            <img src="https://rms.trattc.ac.th/files/44595_21020416161114.jpg" class="card-img-top" alt="img">
+                        </a>
                     </div>
                     <div class="card-body text-center p-1">
                         <span class="card-title" style="color: #FF8C00; font-size: 18px;"><i
